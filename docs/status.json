@@ -1,11 +1,16 @@
 {
   "status": "Actif",
-  "last_run": "2026-12-16T19:13:46.945137",
+  "last_run": "2026-12-17T00:56:51.535022",
   "emails_processed": 0,
-  "emails_processed_date": "2026-12-16",
+  "emails_processed_date": "2026-12-17",
   "active_contacts": 0,
-  "routines_this_week": 5,
+  "routines_this_week": 6,
   "activity": [
+    {
+      "time": "00:56",
+      "type": "crm",
+      "message": "Routine du matin terminee - 0 actions executees"
+    },
     {
       "time": "19:13",
       "type": "crm",
@@ -98,11 +103,6 @@
     },
     {
       "time": "20:52",
-      "type": "crm",
-      "message": "Relances prospects terminee - 0 actions executees"
-    },
-    {
-      "time": "12:30",
       "type": "crm",
       "message": "Relances prospects terminee - 0 actions executees"
     }
